@@ -58,18 +58,20 @@ I’m an **Information Technology and Network Systems Administration (ASIR)** st
 
 ###
 
-<h1 data-importer="text" align="left">Social Media</h1>
+<h2 data-importer="text" align="left">Social Media</h2>
 
 ###
 
 <div data-importer="socials" align="center">
   <a href="https://www.linkedin.com/in/joel-rovira-luque/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="40" height="40" alt="linkedin logo"  />
+    <img width="12" />
   </a>
   <a href="https://tryhackme.com/p/joelin43" target="_blank">
-    <img src="Assets/tryhackme.svg" width="52" height="40" alt="tryhackme logo"  />
+    <img src="Assets/tryhackme.svg" width="40" height="40" alt="tryhackme logo"  />
   </a>
-  <img href="https://profile.hackthebox.com/profile/019f1225-7afd-7353-8bb7-7509c8694630" src="Assets/htb.png" width="52" height="40" alt="behance logo"  />
+  <img width="12" />
+  <img href="https://profile.hackthebox.com/profile/019f1225-7afd-7353-8bb7-7509c8694630" src="Assets/htb.png" width="40" height="40" alt="behance logo"  />
 </div>
 
 
