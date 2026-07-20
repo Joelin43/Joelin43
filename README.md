@@ -53,7 +53,7 @@ I’m an **Information Technology and Network Systems Administration (ASIR)** st
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
   <img width="12" />
-  <img src="Assets/obsidian-dark.svg" height="40" alt="css logo"  />
+  <img src="Assets/obsidian-dark.svg" width="64" height="64" alt="obsidian logo"  />
 </div>
 
 ###
