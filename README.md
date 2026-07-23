@@ -2,11 +2,11 @@
   <img style="100%" src="https://capsule-render.vercel.app/api?type=wave&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=undefined"  />
 </div>
 
-###
+### 
 
 <h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
 
-###
+### 
 
 <p data-importer="text" align="left">
 
@@ -17,7 +17,7 @@ I’m an **Information Technology and Network Systems Administration (ASIR)** st
 
 <h2 data-importer="text" align="left">About me</h2>
 
-###
+### 
 
 <p data-importer="text" align="left">
 
@@ -36,7 +36,7 @@ I’m an **Information Technology and Network Systems Administration (ASIR)** st
 
 <h2 data-importer="text" align="left">Skills</h2>
 
-###
+### 
 
 <br clear="both">
 
@@ -56,16 +56,12 @@ I’m an **Information Technology and Network Systems Administration (ASIR)** st
   <img src="Assets/obsidian-dark.svg" width="40" height="40" alt="obsidian logo"  />
 </div>
 
-###
+### 
 
 
 <h2 align="left">GitHub Stats</h2>
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Joelin43&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joelin43&layout=compact&theme=github_dark&hide_border=true"/>
 
 <img src="https://streak-stats.demolab.com?user=Joelin43&theme=github-dark&hide_border=true"/>
 
@@ -75,7 +71,7 @@ I’m an **Information Technology and Network Systems Administration (ASIR)** st
 
 <h2 data-importer="text" align="left">Social Media</h2>
 
-###
+### 
 
 <div data-importer="socials" align="center">
   <a href="https://www.linkedin.com/in/joel-rovira-luque/" target="_blank">
@@ -95,4 +91,3 @@ I’m an **Information Technology and Network Systems Administration (ASIR)** st
   <img style="100%" src="https://capsule-render.vercel.app/api?type=wave&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=undefined"  />
 </div>
 
-###
